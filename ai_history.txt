@@ -1,0 +1,14 @@
+The history of artificial intelligence began in antiquity, with myths, stories and rumors of artificial beings endowed with intelligence or consciousness by master craftsmen.
+The seeds of modern AI were planted by philosophers who attempted to describe the human process of thinking as the mechanical manipulation of symbols.
+This work culminated in the invention of the programmable digital computer in the 1940s, a machine based on the abstract essence of mathematical reasoning.
+Alan Turing was a British mathematician who is widely considered to be the father of theoretical computer science and artificial intelligence.
+He proposed the Turing Test in 1950 as a criterion of intelligence, which tests a machine's ability to exhibit intelligent behavior equivalent to that of a human.
+The field of AI research was formally founded at a workshop held at Dartmouth College in 1956.
+The attendees, including John McCarthy, Marvin Minsky, Allen Newell, and Herbert Simon, became the leaders of AI research for many decades.
+They predicted that a machine as intelligent as a human being would exist in no more than a generation, and they were given millions of dollars to make this vision come true.
+In the 1980s, a form of AI program called expert systems was adopted by corporations around the world and knowledge became the focus of mainstream AI research.
+In the 1990s and early 21st century, AI began to be used for logistics, data mining, medical diagnosis, and other areas.
+The breakthrough in Deep Learning occurred around 2012, when neural networks began to outperform traditional algorithms in image recognition.
+Modern AI is now powered by big data and powerful hardware, allowing for the creation of large language models like GPT and Gemini.
+Artificial intelligence today is used in autonomous vehicles, speech recognition, and strategic game systems like AlphaGo.
+The future of AI raises important questions about ethics, safety, and the potential for artificial general intelligence.
